@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TEXMERCH OS</string>
+    <string name="tagline">The Professional Textile &amp; Merchandising Experience.</string>
+    <string name="w_samples">Pending samples</string>
+    <string name="w_deadlines">T&amp;A deadlines</string>
+    <string name="w_styles">Active styles</string>
+    <string name="w_fabric">Fabric booking balance</string>
+    <string name="w_shipment">Shipment status</string>
+    <string name="w_calc">Fabric quick calculator</string>
+</resources>
